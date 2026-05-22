@@ -1,0 +1,31 @@
+$theme-primary: #2b9c66;
+$theme-primary-600: #20774c;
+$theme-accent: #7acaa0;
+$theme-secondary: #43b37b;
+$theme-bg: #f6faf5;
+$theme-surface: #ffffff;
+$theme-surface-soft: #eef6ef;
+$theme-text: #1d3f2c;
+$theme-muted: #5c7c6a;
+$radius: 18px;
+$shadow: 0 14px 28px rgba(31, 85, 56, 0.1);
+
+:root {
+  --theme-primary: #{$theme-primary};
+  --theme-primary-600: #{$theme-primary-600};
+  --theme-accent: #{$theme-accent};
+  --theme-secondary: #{$theme-secondary};
+  --theme-bg: #{$theme-bg};
+  --theme-surface: #{$theme-surface};
+  --theme-surface-soft: #{$theme-surface-soft};
+  --theme-text: #{$theme-text};
+  --theme-muted: #{$theme-muted};
+  --radius: #{$radius};
+  --shadow: #{$shadow};
+  --line: rgba(53, 133, 88, 0.2);
+  --line-strong: rgba(53, 133, 88, 0.34);
+
+  --el-color-primary: #{$theme-primary};
+  --el-color-success: #{$theme-secondary};
+  --el-color-warning: #e4a53d;
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="admin-bg" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6CC88D" />
+      <stop offset="1" stop-color="#1F7B4F" />
+    </linearGradient>
+    <linearGradient id="admin-panel" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6FFF8" />
+      <stop offset="1" stop-color="#DDEFE4" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#admin-bg)" />
+  <path d="M13 20C13 15.582 16.582 12 21 12H43C47.418 12 51 15.582 51 20V44C51 48.418 47.418 52 43 52H21C16.582 52 13 48.418 13 44V20Z" fill="url(#admin-panel)" />
+  <path d="M19 40L27.5 29L33.5 35L40 27L45 33V44H19V40Z" fill="#4BAF74" />
+  <path d="M22 24H42" stroke="#60B985" stroke-width="2.4" stroke-linecap="round" />
+  <circle cx="40.5" cy="20" r="3.5" fill="#2E8F5E" />
+  <path d="M21.5 44C23.5 38.8 27.4 35.8 32 35.8C36.6 35.8 40.5 38.8 42.5 44" stroke="#2B7E54" stroke-width="2.2" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="user-bg" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8AD7A9" />
+      <stop offset="1" stop-color="#2F8D5B" />
+    </linearGradient>
+    <linearGradient id="user-card" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAFFFB" />
+      <stop offset="1" stop-color="#E5F3E8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#user-bg)" />
+  <path d="M13 22C13 16.477 17.477 12 23 12H41C46.523 12 51 16.477 51 22V42C51 47.523 46.523 52 41 52H23C17.477 52 13 47.523 13 42V22Z" fill="url(#user-card)" />
+  <path d="M32 20C27.8579 20 24.5 23.3579 24.5 27.5C24.5 33.625 32 42 32 42C32 42 39.5 33.625 39.5 27.5C39.5 23.3579 36.1421 20 32 20Z" fill="#3AA16A" />
+  <circle cx="32" cy="27.5" r="3.2" fill="#E8FFEF" />
+  <path d="M20 45H44" stroke="#6FB889" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M20 41C23.5 38.5 27 37.5 32 37.5C37 37.5 40.5 38.5 44 41" stroke="#5EAE80" stroke-width="2" stroke-linecap="round" />
+</svg>
